@@ -1,0 +1,834 @@
+{
+  "format": 1,
+  "revision": 33,
+  "school": "専門学校ニホン国際ITカレッジ",
+  "students": [
+    {
+      "id": "0801aad8-ffc2-4ff6-a7a4-7ea7922784e1",
+      "number": "24107",
+      "name": "Sanjar　Mukhammadiev",
+      "kana": "サンジャルムハンマディエフ",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "db9e612d-bc3e-4611-9080-38b5e9500f86",
+          "classId": "570ac058-3962-416a-97bd-feab661f942f",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "8c4b8c71-cda3-4cea-a886-138d7035b636",
+          "subjectId": "031dcf9b-41ac-49b1-9f73-a4b1458fb752",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "e7f2d0e9-8824-4ecc-91a2-e8aa570872fc",
+          "subjectId": "2072f685-09af-4644-bd49-e78dd2e2fb7f",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "844d5127-50b3-4db7-8ed5-965ef766dd3a",
+          "subjectId": "a983bf04-6232-42a4-869d-3ea4deba094c",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "be67b4e5-c2ad-46d4-8d7b-2456eb993425",
+          "subjectId": "aea20811-286c-4ded-b917-3b47987f903d",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "5eac8a7f-3fd4-476d-bd30-5de949417eea",
+      "number": "24116",
+      "name": "paradip",
+      "kana": "プラデプ",
+      "status": "休学",
+      "periods": [
+        {
+          "id": "bd284d18-cdc3-467d-82d4-8d6b63cda844",
+          "classId": "570ac058-3962-416a-97bd-feab661f942f",
+          "start": "2026-04-01",
+          "end": "2026-11-30"
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "f4dde9a5-847e-41ae-aa7f-1a42669b8f11",
+          "subjectId": "031dcf9b-41ac-49b1-9f73-a4b1458fb752",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "d1076a9d-1a90-47f2-9518-56f2be65ef7a",
+          "subjectId": "2072f685-09af-4644-bd49-e78dd2e2fb7f",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "8d716ea5-efa7-4caa-9e16-8b4176ae4e4f",
+          "subjectId": "a983bf04-6232-42a4-869d-3ea4deba094c",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "235be1cb-6838-41d4-8d93-753dc77e3687",
+          "subjectId": "aea20811-286c-4ded-b917-3b47987f903d",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "statusDate": "2026-12-01"
+    },
+    {
+      "id": "bed893c4-9e79-42c6-9092-06323bca14cf",
+      "number": "24118",
+      "name": "bibek",
+      "kana": "ビベク",
+      "status": "休学",
+      "periods": [
+        {
+          "id": "00122dad-47f9-4a3a-b5c7-1bde572e5107",
+          "classId": "570ac058-3962-416a-97bd-feab661f942f",
+          "start": "2026-04-01",
+          "end": "2026-11-30"
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "aba61fcd-3f69-4ba4-b130-ed5be366c9ea",
+          "subjectId": "031dcf9b-41ac-49b1-9f73-a4b1458fb752",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "437687e7-3f61-4678-8c46-4566f6a40de5",
+          "subjectId": "2072f685-09af-4644-bd49-e78dd2e2fb7f",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "6aad0a7c-9f61-4fdf-8f0b-0e07dd66af3c",
+          "subjectId": "a983bf04-6232-42a4-869d-3ea4deba094c",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "f4152160-cfcd-485b-97d5-60fe5d37d3be",
+          "subjectId": "aea20811-286c-4ded-b917-3b47987f903d",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "statusDate": "2026-12-01"
+    }
+  ],
+  "classes": [
+    {
+      "id": "570ac058-3962-416a-97bd-feab661f942f",
+      "name": "3-1PM",
+      "year": "2026"
+    },
+    {
+      "id": "c0970ac5-dbcf-4375-9078-01a20644099c",
+      "name": "java ",
+      "year": "2026"
+    },
+    {
+      "id": "83fbddc5-9ff5-4777-9654-59863a15d1b7",
+      "name": "python",
+      "year": "2026"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "031dcf9b-41ac-49b1-9f73-a4b1458fb752",
+      "code": "AA123",
+      "name": "システム開発",
+      "start": "2026-04-01",
+      "end": "2026-12-31"
+    },
+    {
+      "id": "2072f685-09af-4644-bd49-e78dd2e2fb7f",
+      "code": "AA213",
+      "name": "ネットワーク",
+      "start": "2026-04-01",
+      "end": "2026-12-31"
+    },
+    {
+      "id": "a983bf04-6232-42a4-869d-3ea4deba094c",
+      "code": "AB123",
+      "name": "生成AI",
+      "start": "2026-04-01",
+      "end": "2026-12-31"
+    },
+    {
+      "id": "aea20811-286c-4ded-b917-3b47987f903d",
+      "code": "AB213",
+      "name": "アルゴリズム",
+      "start": "2026-04-01",
+      "end": "2027-01-07"
+    }
+  ],
+  "lessons": [],
+  "attendance": {},
+  "holidays": [
+    {
+      "id": "8939b322-040f-4826-91f4-3e5af8aed9bb",
+      "date": "2026-12-25",
+      "name": "冬休み",
+      "classId": ""
+    }
+  ],
+  "users": [
+    {
+      "id": "admin",
+      "login": "admin",
+      "name": "管理者（確認用）",
+      "role": "admin",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "office",
+      "login": "office",
+      "name": "教務（確認用）",
+      "role": "office",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "teacher",
+      "login": "teacher",
+      "name": "教員（確認用）",
+      "role": "teacher",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    }
+  ],
+  "audit": [
+    {
+      "id": "4b29b468-4eae-48d4-9f6f-ac585cf74f65",
+      "time": "2026-12-01T06:34:11.816Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "JSON読込",
+      "target": "all",
+      "before": null,
+      "after": {
+        "students": 0,
+        "lessons": 0
+      },
+      "reason": "確認して復元"
+    },
+    {
+      "id": "f389c986-e9ce-4314-8d6a-d00ecc667f53",
+      "time": "2026-12-01T06:40:32.925Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "570ac058-3962-416a-97bd-feab661f942f",
+      "before": null,
+      "after": {
+        "id": "570ac058-3962-416a-97bd-feab661f942f",
+        "name": "3-1PM",
+        "year": "2026"
+      },
+      "reason": ""
+    },
+    {
+      "id": "45619802-87dd-4c2b-b8bc-f7237a747da0",
+      "time": "2026-12-01T06:43:10.198Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "c0970ac5-dbcf-4375-9078-01a20644099c",
+      "before": null,
+      "after": {
+        "id": "c0970ac5-dbcf-4375-9078-01a20644099c",
+        "name": "java ",
+        "year": "2026"
+      },
+      "reason": ""
+    },
+    {
+      "id": "2c1d5f2a-dac6-428a-8ed3-c7c979da1412",
+      "time": "2026-12-01T06:43:19.515Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "83fbddc5-9ff5-4777-9654-59863a15d1b7",
+      "before": null,
+      "after": {
+        "id": "83fbddc5-9ff5-4777-9654-59863a15d1b7",
+        "name": "python",
+        "year": "2026"
+      },
+      "reason": ""
+    },
+    {
+      "id": "4b385a23-1d50-4a16-92ff-cb73d210852d",
+      "time": "2026-12-01T06:47:31.948Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "031dcf9b-41ac-49b1-9f73-a4b1458fb752",
+      "before": null,
+      "after": {
+        "id": "031dcf9b-41ac-49b1-9f73-a4b1458fb752",
+        "code": "AA123",
+        "name": "システム開発",
+        "start": "2026-04-01",
+        "end": "2026-12-31"
+      },
+      "reason": ""
+    },
+    {
+      "id": "267fa550-d1ed-4e47-983e-67c7dce0e6da",
+      "time": "2026-12-01T06:48:32.001Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "2072f685-09af-4644-bd49-e78dd2e2fb7f",
+      "before": null,
+      "after": {
+        "id": "2072f685-09af-4644-bd49-e78dd2e2fb7f",
+        "code": "AA213",
+        "name": "ネットワーク",
+        "start": "2026-04-01",
+        "end": "2026-12-31"
+      },
+      "reason": ""
+    },
+    {
+      "id": "3e75b159-fa83-4d62-b4e3-956ebb2edc17",
+      "time": "2026-12-01T06:49:23.667Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "a983bf04-6232-42a4-869d-3ea4deba094c",
+      "before": null,
+      "after": {
+        "id": "a983bf04-6232-42a4-869d-3ea4deba094c",
+        "code": "AB123",
+        "name": "生成AI",
+        "start": "2026-04-01",
+        "end": "2026-12-31"
+      },
+      "reason": ""
+    },
+    {
+      "id": "ad579347-f183-4746-8a6d-373bf02ac85c",
+      "time": "2026-12-01T06:52:00.832Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "aea20811-286c-4ded-b917-3b47987f903d",
+      "before": null,
+      "after": {
+        "id": "aea20811-286c-4ded-b917-3b47987f903d",
+        "code": "AB213",
+        "name": "dfd",
+        "start": "2026-04-01",
+        "end": "2026-12-31"
+      },
+      "reason": ""
+    },
+    {
+      "id": "b345e6f4-f083-414a-aadb-468a55f1436e",
+      "time": "2026-12-01T06:52:42.408Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "aea20811-286c-4ded-b917-3b47987f903d",
+      "before": {
+        "id": "aea20811-286c-4ded-b917-3b47987f903d",
+        "code": "AB213",
+        "name": "dfd",
+        "start": "2026-04-01",
+        "end": "2026-12-31"
+      },
+      "after": {
+        "id": "aea20811-286c-4ded-b917-3b47987f903d",
+        "code": "AB213",
+        "name": "アルゴリズム",
+        "start": "2026-04-01",
+        "end": "2027-01-07"
+      },
+      "reason": "ああああああああ！"
+    },
+    {
+      "id": "e9429fca-d403-4991-bfeb-ff81c0f2dee5",
+      "time": "2026-12-01T06:56:10.697Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "0801aad8-ffc2-4ff6-a7a4-7ea7922784e1",
+      "before": null,
+      "after": {
+        "id": "0801aad8-ffc2-4ff6-a7a4-7ea7922784e1",
+        "number": "24107",
+        "name": "Sanjar　Mukhammadiev",
+        "kana": "サンジャルムハンマディエフ",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "db9e612d-bc3e-4611-9080-38b5e9500f86",
+            "classId": "570ac058-3962-416a-97bd-feab661f942f",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "8c4b8c71-cda3-4cea-a886-138d7035b636",
+            "subjectId": "031dcf9b-41ac-49b1-9f73-a4b1458fb752",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "e7f2d0e9-8824-4ecc-91a2-e8aa570872fc",
+            "subjectId": "2072f685-09af-4644-bd49-e78dd2e2fb7f",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "844d5127-50b3-4db7-8ed5-965ef766dd3a",
+            "subjectId": "a983bf04-6232-42a4-869d-3ea4deba094c",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "be67b4e5-c2ad-46d4-8d7b-2456eb993425",
+            "subjectId": "aea20811-286c-4ded-b917-3b47987f903d",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "f6cc0577-da40-4a63-a0fe-43e938a15160",
+      "time": "2026-12-01T06:57:56.088Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "5eac8a7f-3fd4-476d-bd30-5de949417eea",
+      "before": null,
+      "after": {
+        "id": "5eac8a7f-3fd4-476d-bd30-5de949417eea",
+        "number": "24116",
+        "name": "paradip",
+        "kana": "プラデプ",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "bd284d18-cdc3-467d-82d4-8d6b63cda844",
+            "classId": "570ac058-3962-416a-97bd-feab661f942f",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "f4dde9a5-847e-41ae-aa7f-1a42669b8f11",
+            "subjectId": "031dcf9b-41ac-49b1-9f73-a4b1458fb752",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "d1076a9d-1a90-47f2-9518-56f2be65ef7a",
+            "subjectId": "2072f685-09af-4644-bd49-e78dd2e2fb7f",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "8d716ea5-efa7-4caa-9e16-8b4176ae4e4f",
+            "subjectId": "a983bf04-6232-42a4-869d-3ea4deba094c",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "235be1cb-6838-41d4-8d93-753dc77e3687",
+            "subjectId": "aea20811-286c-4ded-b917-3b47987f903d",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "1ad42033-b8cc-4daa-b246-120545d2a11b",
+      "time": "2026-12-01T07:00:58.087Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "学生状態",
+      "target": "5eac8a7f-3fd4-476d-bd30-5de949417eea",
+      "before": {
+        "id": "5eac8a7f-3fd4-476d-bd30-5de949417eea",
+        "number": "24116",
+        "name": "paradip",
+        "kana": "プラデプ",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "bd284d18-cdc3-467d-82d4-8d6b63cda844",
+            "classId": "570ac058-3962-416a-97bd-feab661f942f",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "f4dde9a5-847e-41ae-aa7f-1a42669b8f11",
+            "subjectId": "031dcf9b-41ac-49b1-9f73-a4b1458fb752",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "d1076a9d-1a90-47f2-9518-56f2be65ef7a",
+            "subjectId": "2072f685-09af-4644-bd49-e78dd2e2fb7f",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "8d716ea5-efa7-4caa-9e16-8b4176ae4e4f",
+            "subjectId": "a983bf04-6232-42a4-869d-3ea4deba094c",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "235be1cb-6838-41d4-8d93-753dc77e3687",
+            "subjectId": "aea20811-286c-4ded-b917-3b47987f903d",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ]
+      },
+      "after": {
+        "id": "5eac8a7f-3fd4-476d-bd30-5de949417eea",
+        "number": "24116",
+        "name": "paradip",
+        "kana": "プラデプ",
+        "status": "休学",
+        "periods": [
+          {
+            "id": "bd284d18-cdc3-467d-82d4-8d6b63cda844",
+            "classId": "570ac058-3962-416a-97bd-feab661f942f",
+            "start": "2026-04-01",
+            "end": "2026-11-30"
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "f4dde9a5-847e-41ae-aa7f-1a42669b8f11",
+            "subjectId": "031dcf9b-41ac-49b1-9f73-a4b1458fb752",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "d1076a9d-1a90-47f2-9518-56f2be65ef7a",
+            "subjectId": "2072f685-09af-4644-bd49-e78dd2e2fb7f",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "8d716ea5-efa7-4caa-9e16-8b4176ae4e4f",
+            "subjectId": "a983bf04-6232-42a4-869d-3ea4deba094c",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "235be1cb-6838-41d4-8d93-753dc77e3687",
+            "subjectId": "aea20811-286c-4ded-b917-3b47987f903d",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "statusDate": "2026-12-01"
+      },
+      "reason": "ああああああああ！"
+    },
+    {
+      "id": "ced882e2-2a43-48f5-9d46-124a1e351b84",
+      "time": "2026-12-01T07:01:41.988Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "学生状態",
+      "target": "5eac8a7f-3fd4-476d-bd30-5de949417eea",
+      "before": {
+        "id": "5eac8a7f-3fd4-476d-bd30-5de949417eea",
+        "number": "24116",
+        "name": "paradip",
+        "kana": "プラデプ",
+        "status": "退学",
+        "periods": [
+          {
+            "id": "bd284d18-cdc3-467d-82d4-8d6b63cda844",
+            "classId": "570ac058-3962-416a-97bd-feab661f942f",
+            "start": "2026-04-01",
+            "end": "2026-11-30"
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "f4dde9a5-847e-41ae-aa7f-1a42669b8f11",
+            "subjectId": "031dcf9b-41ac-49b1-9f73-a4b1458fb752",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "d1076a9d-1a90-47f2-9518-56f2be65ef7a",
+            "subjectId": "2072f685-09af-4644-bd49-e78dd2e2fb7f",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "8d716ea5-efa7-4caa-9e16-8b4176ae4e4f",
+            "subjectId": "a983bf04-6232-42a4-869d-3ea4deba094c",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "235be1cb-6838-41d4-8d93-753dc77e3687",
+            "subjectId": "aea20811-286c-4ded-b917-3b47987f903d",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "statusDate": "2026-12-01"
+      },
+      "after": {
+        "id": "5eac8a7f-3fd4-476d-bd30-5de949417eea",
+        "number": "24116",
+        "name": "paradip",
+        "kana": "プラデプ",
+        "status": "休学",
+        "periods": [
+          {
+            "id": "bd284d18-cdc3-467d-82d4-8d6b63cda844",
+            "classId": "570ac058-3962-416a-97bd-feab661f942f",
+            "start": "2026-04-01",
+            "end": "2026-11-30"
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "f4dde9a5-847e-41ae-aa7f-1a42669b8f11",
+            "subjectId": "031dcf9b-41ac-49b1-9f73-a4b1458fb752",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "d1076a9d-1a90-47f2-9518-56f2be65ef7a",
+            "subjectId": "2072f685-09af-4644-bd49-e78dd2e2fb7f",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "8d716ea5-efa7-4caa-9e16-8b4176ae4e4f",
+            "subjectId": "a983bf04-6232-42a4-869d-3ea4deba094c",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "235be1cb-6838-41d4-8d93-753dc77e3687",
+            "subjectId": "aea20811-286c-4ded-b917-3b47987f903d",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "statusDate": "2026-12-01"
+      },
+      "reason": "ああああああ"
+    },
+    {
+      "id": "55676009-a998-429a-8a65-af69a392b03e",
+      "time": "2026-12-01T07:02:13.933Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "bed893c4-9e79-42c6-9092-06323bca14cf",
+      "before": null,
+      "after": {
+        "id": "bed893c4-9e79-42c6-9092-06323bca14cf",
+        "number": "24118",
+        "name": "bibek",
+        "kana": "ビベク",
+        "status": "休学",
+        "periods": [
+          {
+            "id": "00122dad-47f9-4a3a-b5c7-1bde572e5107",
+            "classId": "570ac058-3962-416a-97bd-feab661f942f",
+            "start": "2026-04-01",
+            "end": "2026-11-30"
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "aba61fcd-3f69-4ba4-b130-ed5be366c9ea",
+            "subjectId": "031dcf9b-41ac-49b1-9f73-a4b1458fb752",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "437687e7-3f61-4678-8c46-4566f6a40de5",
+            "subjectId": "2072f685-09af-4644-bd49-e78dd2e2fb7f",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "6aad0a7c-9f61-4fdf-8f0b-0e07dd66af3c",
+            "subjectId": "a983bf04-6232-42a4-869d-3ea4deba094c",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "f4152160-cfcd-485b-97d5-60fe5d37d3be",
+            "subjectId": "aea20811-286c-4ded-b917-3b47987f903d",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "statusDate": "2026-12-01"
+      },
+      "reason": ""
+    },
+    {
+      "id": "47eb70c7-e44b-4747-bef5-283eed5abc91",
+      "time": "2026-12-01T07:02:29.335Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "学生状態",
+      "target": "bed893c4-9e79-42c6-9092-06323bca14cf",
+      "before": {
+        "id": "bed893c4-9e79-42c6-9092-06323bca14cf",
+        "number": "24118",
+        "name": "bibek",
+        "kana": "ビベク",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "00122dad-47f9-4a3a-b5c7-1bde572e5107",
+            "classId": "570ac058-3962-416a-97bd-feab661f942f",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "aba61fcd-3f69-4ba4-b130-ed5be366c9ea",
+            "subjectId": "031dcf9b-41ac-49b1-9f73-a4b1458fb752",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "437687e7-3f61-4678-8c46-4566f6a40de5",
+            "subjectId": "2072f685-09af-4644-bd49-e78dd2e2fb7f",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "6aad0a7c-9f61-4fdf-8f0b-0e07dd66af3c",
+            "subjectId": "a983bf04-6232-42a4-869d-3ea4deba094c",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "f4152160-cfcd-485b-97d5-60fe5d37d3be",
+            "subjectId": "aea20811-286c-4ded-b917-3b47987f903d",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ]
+      },
+      "after": {
+        "id": "bed893c4-9e79-42c6-9092-06323bca14cf",
+        "number": "24118",
+        "name": "bibek",
+        "kana": "ビベク",
+        "status": "休学",
+        "periods": [
+          {
+            "id": "00122dad-47f9-4a3a-b5c7-1bde572e5107",
+            "classId": "570ac058-3962-416a-97bd-feab661f942f",
+            "start": "2026-04-01",
+            "end": "2026-11-30"
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "aba61fcd-3f69-4ba4-b130-ed5be366c9ea",
+            "subjectId": "031dcf9b-41ac-49b1-9f73-a4b1458fb752",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "437687e7-3f61-4678-8c46-4566f6a40de5",
+            "subjectId": "2072f685-09af-4644-bd49-e78dd2e2fb7f",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "6aad0a7c-9f61-4fdf-8f0b-0e07dd66af3c",
+            "subjectId": "a983bf04-6232-42a4-869d-3ea4deba094c",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "f4152160-cfcd-485b-97d5-60fe5d37d3be",
+            "subjectId": "aea20811-286c-4ded-b917-3b47987f903d",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "statusDate": "2026-12-01"
+      },
+      "reason": "ああああああああああ！"
+    },
+    {
+      "id": "4f601a82-e745-4324-acbc-082072c46a95",
+      "time": "2026-12-01T07:03:07.458Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ holidays",
+      "target": "8939b322-040f-4826-91f4-3e5af8aed9bb",
+      "before": null,
+      "after": {
+        "id": "8939b322-040f-4826-91f4-3e5af8aed9bb",
+        "date": "2026-12-25",
+        "name": "冬休み",
+        "classId": ""
+      },
+      "reason": ""
+    }
+  ],
+  "closures": [],
+  "rules": [
+    {
+      "id": "v1",
+      "start": "2000-01-01",
+      "lateEvery": 3
+    }
+  ],
+  "periods": [
+    "AM1",
+    "AM2",
+    "PM1",
+    "PM2"
+  ],
+  "teacherEditOthers": false,
+  "backupDir": "JSONファイルとして保存",
+  "checklist": {}
+}
